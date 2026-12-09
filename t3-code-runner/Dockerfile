@@ -46,9 +46,9 @@ RUN set -eux; \
 # clients and servers must speak the same protocol version. To upgrade, change
 # T3_VERSION and both checksums (from the release's SHA256SUMS file) together,
 # and bump the add-on version in config.yaml.
-ARG T3_VERSION=0.1.14
-ARG T3_SHA256_ARM64=33044030a98677fd09fc47eb2ad01eea166c53416be25fe46269c97fe27c82af
-ARG T3_SHA256_X64=fa7dac81fc43fe23a0fca9aff1dfbbd3aee1c34de8081a5c3055246153ced0d2
+ARG T3_VERSION=0.1.15
+ARG T3_SHA256_ARM64=e7dc5bb8d5fd0059fbca314810fd12e5e42b65f4222514059e6cd1b8c4670015
+ARG T3_SHA256_X64=ea80913cdfb6c823614cac110dc86b32dc7a9fb3369cedacea029ef08414e7a4
 RUN set -eux; \
     case "$(dpkg --print-architecture)" in \
       arm64) T3_ARCH=arm64; T3_SHA256="${T3_SHA256_ARM64}" ;; \
